@@ -40,9 +40,10 @@ public class BlockEntityDistillery extends FaktocraftBlockEntity
   public static final int POWER_PER_TICK = 16;
   public static final float SULFUR_CHANCE = 0.05F;
 
-  public final FluidStorage oilTank = new FluidStorage(4000);
-  public final FluidStorage acidTank = new FluidStorage(2000);
-  public final FluidStorage waterTank = new FluidStorage(4000);
+  public final FluidStorage oilTank = new FluidStorage(4000, v -> v.getFluid().isSame(ModFluids.OIL.still()));
+  public final FluidStorage acidTank = new FluidStorage(2000,
+      v -> v.getFluid().isSame(ModFluids.SULFURIC_ACID.still()));
+  public final FluidStorage waterTank = new FluidStorage(4000, v -> v.getFluid().isSame(Fluids.WATER));
   public final FluidStorage fuelTank = new FluidStorage(4000, v -> v.getFluid() == ModFluids.FUEL.still())
       .markOutputOnly();
 

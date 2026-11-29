@@ -343,7 +343,7 @@ public final class RadiationManager {
             continue;
           }
           collectOres(level, loaded, firstSection, lastSection, oreCache, time, oreStrength, sources);
-          for (BlockEntity blockEntity : loaded.getBlockEntities().values()) {
+          for (BlockEntity blockEntity : loaded.getBlockEntities().values().toArray(new BlockEntity[0])) {
             if (blockEntity.isRemoved() || !seenBlocks.add(blockEntity.getBlockPos().asLong())) {
               continue;
             }
