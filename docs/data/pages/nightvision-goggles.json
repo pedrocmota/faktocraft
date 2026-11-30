@@ -1,0 +1,113 @@
+{
+  "blocks": [
+    {
+      "type": "p",
+      "en": "**Night Vision Goggles** are an electric helmet-slot piece that toggles permanent **Night Vision** at the press of a key. They run on **Medium** tier power, double as a decent early helmet while charged, and later become the core of the [Nano Helmet](#/nano-armor).",
+      "pt": "Os **Óculos de visão noturna** são uma peça elétrica para o slot de capacete que liga e desliga **Visão Noturna** ao apertar uma tecla. Eles usam energia de tensão **Média**, dão alguma proteção enquanto carregados e depois viram o núcleo do [Capacete nano](#/nano-armor)."
+    },
+    {
+      "type": "icons",
+      "items": [
+        {
+          "name": {
+            "en": "Night Vision Goggles",
+            "pt": "Óculos de visão noturna"
+          },
+          "icon": {
+            "item": "item/armor/nightvision_goggles"
+          },
+          "desc": {
+            "en": "100,000 IE (Medium, 128 IE/t), 3 armor points, 2.0 toughness while charged.",
+            "pt": "100.000 IE (Média, 128 IE/t), 3 pontos de armadura e 2,0 de resistência enquanto carregados."
+          }
+        }
+      ]
+    },
+    {
+      "type": "h",
+      "en": "Stats & recipe",
+      "pt": "Atributos e receita"
+    },
+    {
+      "type": "table",
+      "headers": {
+        "en": [
+          "Property",
+          "Value"
+        ],
+        "pt": [
+          "Propriedade",
+          "Valor"
+        ]
+      },
+      "rows": [
+        [
+          {
+            "en": "Slot & defense",
+            "pt": "Slot e defesa"
+          },
+          {
+            "en": "Helmet - 3 armor, 2.0 toughness (0 when empty)",
+            "pt": "Capacete - 3 de armadura, 2,0 de resistência (0 quando vazio)"
+          }
+        ],
+        [
+          {
+            "en": "Capacity & tier",
+            "pt": "Capacidade e tensão"
+          },
+          {
+            "en": "100,000 IE - Medium (128 IE/t max charge)",
+            "pt": "100.000 IE - Média (recarga máx. de 128 IE/t)"
+          }
+        ],
+        [
+          {
+            "en": "Night vision drain",
+            "pt": "Consumo da visão noturna"
+          },
+          {
+            "en": "20 IE/s (5,000 s / ~83 minutes on a full charge)",
+            "pt": "20 IE/s (5.000 s / ~83 minutos com carga cheia)"
+          }
+        ],
+        [
+          {
+            "en": "Recipe",
+            "pt": "Receita"
+          },
+          {
+            "en": "1 Advanced Light Battery (top center), Luminator - Reinforced Glass - Luminator (middle), Rubber - Advanced Circuit - Rubber (bottom)",
+            "pt": "1 Bateria leve avançada (topo centro), Luminária - Vidro reforçado - Luminária (meio), Borracha - Circuito eletrônico avançado - Borracha (baixo)"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "h",
+      "en": "How it works",
+      "pt": "Como funciona"
+    },
+    {
+      "type": "list",
+      "en": [
+        "**Toggle keybind**: press **`C`** (configurable under *Toggle Night Vision* in Controls) while wearing the goggles to turn Night Vision on or off. This works identically on the [Nano Helmet](#/nano-armor) and [Quantum Helmet](#/quantum-armor).",
+        "**Continuous drain**: active Night Vision checks charge once per second and spends **20 IE/s**. Taking the goggles off or dropping below 20 IE immediately shuts the effect off.",
+        "**Damage drain**: like all electric armor, taking damage drains **`500 x damage` IE** from the helmet. If the buffer hits 0 IE, the armor and toughness bonuses deactivate until you recharge it.",
+        "**Charging**: recharge in a [Battery Box](#/battery-box) / CESU, in a machine's battery dock, on a **Charge Pad**, or from charging batteries in your inventory."
+      ],
+      "pt": [
+        "**Tecla de atalho**: aperte **`C`** (configurável em *Alternar Visão Noturna* nos Controles) usando os óculos para ligar ou desligar a Visão Noturna. Funciona igual no [Capacete nano](#/nano-armor) e no [Capacete quântico](#/quantum-armor).",
+        "**Consumo contínuo**: a Visão Noturna ativa verifica a carga a cada segundo e gasta **20 IE/s**. Tirar os óculos ou cair abaixo de 20 IE desliga o efeito na hora.",
+        "**Consumo ao tomar dano**: como toda armadura elétrica, sofrer dano gasta **`500 x dano` IE** do capacete. Se a carga zerar, os bônus de armadura e resistência somem até você recarregar.",
+        "**Recarga**: recarregue em uma [Caixa de bateria](#/battery-box) / CESU, no dock de bateria de uma máquina, numa **Plataforma de carga** ou com baterias de recarga no inventário."
+      ]
+    },
+    {
+      "type": "callout",
+      "style": "tip",
+      "en": "Do not throw your goggles away once you outgrow them - they are a required ingredient to craft the [Nano Helmet](#/nano-armor), which keeps the exact same **`C`** night vision mode with 10x the battery.",
+      "pt": "Não jogue seus óculos fora quando evoluir - eles são um ingrediente obrigatório para fazer o [Capacete nano](#/nano-armor), que mantém o mesmo modo de visão noturna na tecla **`C`** com 10x mais bateria."
+    }
+  ]
+}

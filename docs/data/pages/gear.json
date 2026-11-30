@@ -51,7 +51,8 @@
           "desc": {
             "en": "Energy-powered protection - damage drains charge.",
             "pt": "Proteção movida a energia - dano consome carga."
-          }
+          },
+          "link": "nano-armor"
         },
         {
           "name": {
@@ -64,7 +65,8 @@
           "desc": {
             "en": "The endgame suit.",
             "pt": "O traje de fim de jogo."
-          }
+          },
+          "link": "quantum-armor"
         },
         {
           "name": {
@@ -77,7 +79,8 @@
           "desc": {
             "en": "Toggleable night vision on a keybind.",
             "pt": "Visão noturna alternável por atalho."
-          }
+          },
+          "link": "nightvision-goggles"
         }
       ]
     },

@@ -1,0 +1,191 @@
+{
+  "stackedCards": true,
+  "blocks": [
+    {
+      "type": "p",
+      "en": "**Nano Armor** is the mid-to-late game electric armor set crafted from **Carbon Plates** and **Energy Crystals**. Every piece stores **1,000,000 IE**, charges at **High** tier (`512 IE/t`), delivers diamond-grade protection while powered, and brings built-in [Night Vision](#/nightvision-goggles), fall-damage reduction and energy-powered protection against shocks, fire and hazardous fluids.",
+      "pt": "A **Armadura nano** é o conjunto elétrico do meio para o fim de jogo, feita com **Placas de carbono** e **Cristais de energia**. Cada peça armazena **1.000.000 IE**, carrega na tensão **Alta** (`512 IE/t`), entrega proteção nível diamante enquanto carregada e traz [Visão Noturna](#/nightvision-goggles) embutida, redução de queda e proteção movida a energia contra choques, fogo e fluidos perigosos."
+    },
+    {
+      "type": "icons",
+      "items": [
+        {
+          "name": {
+            "en": "Nano Helmet",
+            "pt": "Capacete nano"
+          },
+          "icon": {
+            "item": "item/armor/nano_helmet"
+          },
+          "desc": {
+            "en": "4 Carbon Plates, 1 Energy Crystal, 1 Night Vision Goggles. 3 armor, 2.0 toughness. Built-in Night Vision (`C`, 20 IE/s).",
+            "pt": "4 Placas de carbono, 1 Cristal de energia, 1 Óculos de visão noturna. 3 de armadura, 2,0 de resistência. Visão Noturna embutida (`C`, 20 IE/s)."
+          }
+        },
+        {
+          "name": {
+            "en": "Nano Chestplate",
+            "pt": "Peitoral nano"
+          },
+          "icon": {
+            "item": "item/armor/nano_chestplate"
+          },
+          "desc": {
+            "en": "7 Carbon Plates around 1 Energy Crystal. 8 armor, 2.0 toughness. Clears burning while wearing a charged full suit.",
+            "pt": "7 Placas de carbono em volta de 1 Cristal de energia. 8 de armadura, 2,0 de resistência. Apaga chamas usando o conjunto completo carregado."
+          }
+        },
+        {
+          "name": {
+            "en": "Nano Leggings",
+            "pt": "Calças nano"
+          },
+          "icon": {
+            "item": "item/armor/nano_leggings"
+          },
+          "desc": {
+            "en": "6 Carbon Plates and 1 Energy Crystal, leggings shape. 6 armor, 2.0 toughness.",
+            "pt": "6 Placas de carbono e 1 Cristal de energia, formato de calças. 6 de armadura, 2,0 de resistência."
+          }
+        },
+        {
+          "name": {
+            "en": "Nano Boots",
+            "pt": "Botas nano"
+          },
+          "icon": {
+            "item": "item/armor/nano_boots"
+          },
+          "desc": {
+            "en": "4 Carbon Plates and 1 Energy Crystal. 3 armor, 2.0 toughness. Soft landings (`÷ 3.3`) and cable shock absorption (500 IE).",
+            "pt": "4 Placas de carbono e 1 Cristal de energia. 3 de armadura, 2,0 de resistência. Quedas macias (`÷ 3,3`) e absorção de choque de cabos (500 IE)."
+          }
+        }
+      ]
+    },
+    {
+      "type": "h",
+      "en": "Pieces & recipes",
+      "pt": "Peças e receitas"
+    },
+    {
+      "type": "table",
+      "headers": {
+        "en": [
+          "Piece",
+          "Defense",
+          "Energy",
+          "Recipe"
+        ],
+        "pt": [
+          "Peça",
+          "Defesa",
+          "Energia",
+          "Receita"
+        ]
+      },
+      "rows": [
+        [
+          {
+            "en": "Nano Helmet",
+            "pt": "Capacete nano"
+          },
+          {
+            "en": "3 armor, 2.0 toughness",
+            "pt": "3 armadura, 2,0 resistência"
+          },
+          "1,000,000 IE (High)",
+          {
+            "en": "4 Carbon Plates, 1 Energy Crystal, 1 Night Vision Goggles",
+            "pt": "4 Placas de carbono, 1 Cristal de energia, 1 Óculos de visão noturna"
+          }
+        ],
+        [
+          {
+            "en": "Nano Chestplate",
+            "pt": "Peitoral nano"
+          },
+          {
+            "en": "8 armor, 2.0 toughness",
+            "pt": "8 armadura, 2,0 resistência"
+          },
+          "1,000,000 IE (High)",
+          {
+            "en": "7 Carbon Plates, 1 Energy Crystal",
+            "pt": "7 Placas de carbono, 1 Cristal de energia"
+          }
+        ],
+        [
+          {
+            "en": "Nano Leggings",
+            "pt": "Calças nano"
+          },
+          {
+            "en": "6 armor, 2.0 toughness",
+            "pt": "6 armadura, 2,0 resistência"
+          },
+          "1,000,000 IE (High)",
+          {
+            "en": "6 Carbon Plates, 1 Energy Crystal",
+            "pt": "6 Placas de carbono, 1 Cristal de energia"
+          }
+        ],
+        [
+          {
+            "en": "Nano Boots",
+            "pt": "Botas nano"
+          },
+          {
+            "en": "3 armor, 2.0 toughness",
+            "pt": "3 armadura, 2,0 resistência"
+          },
+          "1,000,000 IE (High)",
+          {
+            "en": "4 Carbon Plates, 1 Energy Crystal",
+            "pt": "4 Placas de carbono, 1 Cristal de energia"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "en": "The complete set gives **20 armor points**, **8.0 toughness** and **4,000,000 IE** total capacity, and all dropped pieces are **fire-resistant** so they will not burn in lava. Every piece is also the base material for its [Quantum Armor](#/quantum-armor) upgrade.",
+      "pt": "O conjunto completo dá **20 pontos de armadura**, **8,0 de resistência** e **4.000.000 IE** de capacidade total, e todas as peças são **resistentes ao fogo** como item caído para não queimarem na lava. Cada peça também é a base para evoluir para a [Armadura quântica](#/quantum-armor)."
+    },
+    {
+      "type": "h",
+      "en": "What the set does",
+      "pt": "O que o conjunto faz"
+    },
+    {
+      "type": "list",
+      "en": [
+        "**Combat charge drain**: instead of durability, every hit you take drains **`500 x damage` IE** per worn piece. When a piece reaches 0 IE, its armor and toughness stop applying until recharged.",
+        "**Helmet alone**: press **`C`** to toggle [Night Vision](#/nightvision-goggles) for **20 IE/s**.",
+        "**Boots alone**: fall distance is divided by **3.3** before damage is calculated, and touching an energized bare [cable](#/energy) or Glass Fibre cable spends **500 IE** from the boots instead of electrocuting you.",
+        "**Full suit - Fire immunity**: cancels fire, lava and magma hits and extinguishes burning players, spending **250 IE** drawn across the four pieces.",
+        "**Full suit - Fluid protection**: blocks contact effects from [Mod Fluids](#/fluids) (oil, fuel, coolant and liquid matter) for **25 IE/tick** (`500 IE/s`), or **50 IE/tick** (`1,000 IE/s`) in corrosive sulfuric acid.",
+        "**Mixable set bonus**: [Quantum Armor](#/quantum-armor) counts toward the same full-suit check, so you can mix Nano and Quantum pieces while upgrading."
+      ],
+      "pt": [
+        "**Consumo em combate**: em vez de durabilidade, cada golpe recebido gasta **`500 x dano` IE** em cada peça vestida. Quando uma peça zera, a armadura e a resistência deixam de valer até recarregar.",
+        "**Capacete sozinho**: aperte **`C`** para alternar a [Visão Noturna](#/nightvision-goggles) gastando **20 IE/s**.",
+        "**Botas sozinhas**: a distância de queda é dividida por **3,3** antes do cálculo de dano, e encostar num [cabo](#/energy) desencapado ou de fibra de vidro energizado gasta **500 IE** das botas em vez de eletrocutar você.",
+        "**Conjunto completo - Imunidade ao fogo**: cancela dano de fogo, lava e magma e apaga o fogo do jogador, gastando **250 IE** divididos entre as quatro peças.",
+        "**Conjunto completo - Proteção a fluidos**: bloqueia os efeitos de contato dos [Fluidos do mod](#/fluids) (petróleo, combustível, refrigerante e matéria líquida) por **25 IE/tick** (`500 IE/s`), ou **50 IE/tick** (`1.000 IE/s`) em ácido sulfúrico corrosivo.",
+        "**Peças combináveis**: a [Armadura quântica](#/quantum-armor) conta para a mesma checagem de conjunto completo, então você pode misturar peças Nano e Quânticas enquanto faz o upgrade."
+      ]
+    },
+    {
+      "type": "callout",
+      "en": "**No radiation protection:** Nano Armor shields you from shocks, fire and fluids, **not** [radiation](#/radiation). Keep a [Hazmat Suit](#/hazmat-suit) for handling uranium, fuel rods, the [Nuclear Reactor](#/nuclear-reactor) or fallout.",
+      "pt": "**Sem proteção contra radiação:** a Armadura nano protege contra choques, fogo e fluidos, **não** contra [radiação](#/radiation). Mantenha um [Traje hazmat](#/hazmat-suit) para mexer com urânio, varetas, o [Reator nuclear](#/nuclear-reactor) ou áreas contaminadas."
+    },
+    {
+      "type": "callout",
+      "style": "tip",
+      "en": "Nano pieces accept **High** tier (`512 IE/t`). Recharging an MFE (`512 IE/t`) or Charge Pad refills an empty piece in roughly 98 seconds, whereas a Low-tier Battery Box (`32 IE/t`) takes over 26 minutes per piece.",
+      "pt": "As peças Nano aceitam tensão **Alta** (`512 IE/t`). Recarregar numa MFE (`512 IE/t`) ou Plataforma de carga enche uma peça vazia em cerca de 98 segundos, enquanto uma Caixa de bateria simples (`32 IE/t`) leva mais de 26 minutos por peça."
+    }
+  ]
+}

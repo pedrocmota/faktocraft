@@ -539,6 +539,36 @@
           "icon": {
             "item": "item/jetpack"
           }
+        },
+        {
+          "id": "nightvision-goggles",
+          "title": {
+            "en": "Night Vision Goggles",
+            "pt": "Óculos de visão noturna"
+          },
+          "icon": {
+            "item": "item/armor/nightvision_goggles"
+          }
+        },
+        {
+          "id": "nano-armor",
+          "title": {
+            "en": "Nano Armor",
+            "pt": "Armadura nano"
+          },
+          "icon": {
+            "item": "item/armor/nano_chestplate"
+          }
+        },
+        {
+          "id": "quantum-armor",
+          "title": {
+            "en": "Quantum Armor",
+            "pt": "Armadura quântica"
+          },
+          "icon": {
+            "item": "item/armor/quantum_chestplate"
+          }
         }
       ]
     },
