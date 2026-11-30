@@ -1,0 +1,199 @@
+{
+  "stackedCards": true,
+  "blocks": [
+    {
+      "type": "p",
+      "en": "**Quantum Armor** is Faktocraft's endgame electric suit, forged by reinforcing each piece of [Nano Armor](#/nano-armor) with **Iridium Plates**. Each piece holds **4,000,000 IE**, charges at **Very High** tier (`2,048 IE/t`), and provides defense beyond netherite (`24` total armor, `12.0` toughness and knockback resistance) alongside all electric Nano protections.",
+      "pt": "A **Armadura quântica** é o traje elétrico de fim de jogo do Faktocraft, forjado reforçando cada peça da [Armadura nano](#/nano-armor) com **Placas de irídio**. Cada peça armazena **4.000.000 IE**, carrega na tensão **Altíssima** (`2.048 IE/t`) e entrega defesa acima da netherita (`24` de armadura total, `12,0` de resistência e resistência à repulsão), junto com todas as proteções elétricas do traje nano."
+    },
+    {
+      "type": "icons",
+      "items": [
+        {
+          "name": {
+            "en": "Quantum Helmet",
+            "pt": "Capacete quântico"
+          },
+          "icon": {
+            "item": "item/armor/quantum_helmet"
+          },
+          "desc": {
+            "en": "5 Iridium Plates around 1 Nano Helmet. 4 armor, 3.0 toughness, 0.1 knockback resistance. Built-in Night Vision (`C`, 20 IE/s).",
+            "pt": "5 Placas de irídio em volta de 1 Capacete nano. 4 de armadura, 3,0 de resistência, 0,1 de resistência à repulsão. Visão Noturna embutida (`C`, 20 IE/s)."
+          }
+        },
+        {
+          "name": {
+            "en": "Quantum Chestplate",
+            "pt": "Peitoral quântico"
+          },
+          "icon": {
+            "item": "item/armor/quantum_chestplate"
+          },
+          "desc": {
+            "en": "7 Iridium Plates around 1 Nano Chestplate. 9 armor, 3.0 toughness, 0.1 knockback resistance. Extinguishes fire with a charged full suit.",
+            "pt": "7 Placas de irídio em volta de 1 Peitoral nano. 9 de armadura, 3,0 de resistência, 0,1 de resistência à repulsão. Apaga fogo com o conjunto completo carregado."
+          }
+        },
+        {
+          "name": {
+            "en": "Quantum Leggings",
+            "pt": "Calças quânticas"
+          },
+          "icon": {
+            "item": "item/armor/quantum_leggings"
+          },
+          "desc": {
+            "en": "7 Iridium Plates around 1 Nano Leggings. 7 armor, 3.0 toughness, 0.1 knockback resistance.",
+            "pt": "7 Placas de irídio em volta de 1 Calças nano. 7 de armadura, 3,0 de resistência, 0,1 de resistência à repulsão."
+          }
+        },
+        {
+          "name": {
+            "en": "Quantum Boots",
+            "pt": "Botas quânticas"
+          },
+          "icon": {
+            "item": "item/armor/quantum_boots"
+          },
+          "desc": {
+            "en": "4 Iridium Plates around 1 Nano Boots. 4 armor, 3.0 toughness, 0.1 knockback resistance. Soft landings (`÷ 3.3`) and cable shock protection (500 IE).",
+            "pt": "4 Placas de irídio em volta de 1 Botas nano. 4 de armadura, 3,0 de resistência, 0,1 de resistência à repulsão. Quedas macias (`÷ 3,3`) e proteção contra choque de cabos (500 IE)."
+          }
+        }
+      ]
+    },
+    {
+      "type": "h",
+      "en": "Pieces & upgrade recipes",
+      "pt": "Peças e receitas de evolução"
+    },
+    {
+      "type": "table",
+      "headers": {
+        "en": [
+          "Piece",
+          "Defense",
+          "Energy",
+          "Recipe"
+        ],
+        "pt": [
+          "Peça",
+          "Defesa",
+          "Energia",
+          "Receita"
+        ]
+      },
+      "rows": [
+        [
+          {
+            "en": "Quantum Helmet",
+            "pt": "Capacete quântico"
+          },
+          {
+            "en": "4 armor, 3.0 toughness, 10% KB res.",
+            "pt": "4 armadura, 3,0 resist., 10% anti-repulsão"
+          },
+          {
+            "en": "4,000,000 IE (Very High)",
+            "pt": "4.000.000 IE (Altíssima)"
+          },
+          {
+            "en": "5 Iridium Plates + 1 Nano Helmet",
+            "pt": "5 Placas de irídio + 1 Capacete nano"
+          }
+        ],
+        [
+          {
+            "en": "Quantum Chestplate",
+            "pt": "Peitoral quântico"
+          },
+          {
+            "en": "9 armor, 3.0 toughness, 10% KB res.",
+            "pt": "9 armadura, 3,0 resist., 10% anti-repulsão"
+          },
+          {
+            "en": "4,000,000 IE (Very High)",
+            "pt": "4.000.000 IE (Altíssima)"
+          },
+          {
+            "en": "7 Iridium Plates + 1 Nano Chestplate",
+            "pt": "7 Placas de irídio + 1 Peitoral nano"
+          }
+        ],
+        [
+          {
+            "en": "Quantum Leggings",
+            "pt": "Calças quânticas"
+          },
+          {
+            "en": "7 armor, 3.0 toughness, 10% KB res.",
+            "pt": "7 armadura, 3,0 resist., 10% anti-repulsão"
+          },
+          {
+            "en": "4,000,000 IE (Very High)",
+            "pt": "4.000.000 IE (Altíssima)"
+          },
+          {
+            "en": "7 Iridium Plates + 1 Nano Leggings",
+            "pt": "7 Placas de irídio + 1 Calças nano"
+          }
+        ],
+        [
+          {
+            "en": "Quantum Boots",
+            "pt": "Botas quânticas"
+          },
+          {
+            "en": "4 armor, 3.0 toughness, 10% KB res.",
+            "pt": "4 armadura, 3,0 resist., 10% anti-repulsão"
+          },
+          {
+            "en": "4,000,000 IE (Very High)",
+            "pt": "4.000.000 IE (Altíssima)"
+          },
+          {
+            "en": "4 Iridium Plates + 1 Nano Boots",
+            "pt": "4 Placas de irídio + 1 Botas nano"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "en": "Upgrading a full [Nano Armor](#/nano-armor) suit takes **23 Iridium Plates** in total. Iridium comes from [Iridium Ore](#/world): crush it into Iridium Shards, compress nine shards into Iridium, craft a Raw Iridium Plate from four Iridium, four Advanced Alloy and a diamond, then compress the raw plate. The [Replicator](#/machines-endgame) can also copy any plate you have scanned. Together the four pieces hold **16,000,000 IE**, provide **24 armor**, **12.0 toughness** and **40% knockback resistance**, and are fire-resistant as dropped items.",
+      "pt": "Evoluir o conjunto completo da [Armadura nano](#/nano-armor) custa **23 Placas de irídio** ao todo. O irídio vem do [Minério de irídio](#/world): triture para obter Fragmentos de irídio, comprima nove fragmentos em Irídio, faça uma Placa de irídio bruta com quatro Irídios, quatro Ligas avançadas e um diamante, e comprima a placa bruta. O [Replicador](#/machines-endgame) também copia qualquer placa que você já escaneou. Juntas, as quatro peças guardam **16.000.000 IE**, dão **24 de armadura**, **12,0 de resistência** e **40% de resistência à repulsão**, e são resistentes ao fogo se caírem no chão."
+    },
+    {
+      "type": "h",
+      "en": "Protections & energy behavior",
+      "pt": "Proteções e consumo de energia"
+    },
+    {
+      "type": "list",
+      "en": [
+        "**Higher combat endurance**: combat hits still drain **`500 x damage` IE** per worn piece, so each Quantum piece absorbs 4x as much damage before running dry compared to Nano.",
+        "**Zero-charge cutoff**: if any piece hits 0 IE, its armor, toughness and knockback resistance turn off until it receives power again.",
+        "**Single-piece perks**: the helmet runs [Night Vision](#/nightvision-goggles) on **`C`** (`20 IE/s`), and the boots cut fall distance by **`3.3`** and absorb bare/Glass Fibre cable touch shocks (`500 IE`).",
+        "**Full-suit protections**: cancels fire/lava/magma damage (`250 IE` across the suit) and neutralizes [Mod Fluids](#/fluids) (`25 IE/t`, or `50 IE/t` in sulfuric acid). Nano and Quantum pieces can be mixed freely to keep the full-suit bonus active."
+      ],
+      "pt": [
+        "**Maior fôlego em combate**: golpes continuam gastando **`500 x dano` IE** por peça vestida, então cada peça quântica aguenta 4x mais dano antes de descarregar em comparação à nano.",
+        "**Corte sem carga**: se qualquer peça chegar a 0 IE, armadura, resistência e anti-repulsão desligam até receber energia de novo.",
+        "**Benefícios por peça**: o capacete roda [Visão Noturna](#/nightvision-goggles) na tecla **`C`** (`20 IE/s`), e as botas dividem quedas por **`3,3`** e absorvem choques de cabos desencapados/fibra de vidro (`500 IE`).",
+        "**Proteções de conjunto completo**: anula dano de fogo/lava/magma (`250 IE` divididos no traje) e neutraliza [Fluidos do mod](#/fluids) (`25 IE/t`, ou `50 IE/t` em ácido sulfúrico). Peças nano e quânticas podem ser misturadas livremente para manter o bônus completo."
+      ]
+    },
+    {
+      "type": "callout",
+      "en": "Just like Nano Armor, Quantum Armor does **not** block [radiation](#/radiation). Keep a [Hazmat Suit](#/hazmat-suit) handy around reactors, uranium dust and fallout.",
+      "pt": "Assim como a Armadura nano, a Armadura quântica **não** bloqueia [radiação](#/radiation). Mantenha um [Traje hazmat](#/hazmat-suit) por perto ao lidar com reatores, pó de urânio e áreas contaminadas."
+    },
+    {
+      "type": "callout",
+      "style": "tip",
+      "en": "Use an **MFSU** (`2,048 IE/t`) or **MFSU Charge Pad** to recharge Quantum Armor - a full 4,000,000 IE piece fills in under 98 seconds at Very High tier.",
+      "pt": "Use uma **MFSU** (`2.048 IE/t`) ou **Plataforma de carga MFSU** para recarregar a Armadura quântica - uma peça de 4.000.000 IE enche em menos de 98 segundos na tensão Altíssima."
+    }
+  ]
+}
