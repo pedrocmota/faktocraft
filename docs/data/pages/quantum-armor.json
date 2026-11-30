@@ -3,8 +3,8 @@
   "blocks": [
     {
       "type": "p",
-      "en": "**Quantum Armor** is Faktocraft's endgame electric suit, forged by reinforcing each piece of [Nano Armor](#/nano-armor) with **Iridium Plates**. Each piece holds **4,000,000 IE**, charges at **Very High** tier (`2,048 IE/t`), and provides netherite-grade defense (`24` total armor, `12.0` toughness and knockback resistance) alongside all electric Nano protections.",
-      "pt": "A **Armadura quântica** é o traje elétrico de fim de jogo do Faktocraft, forjado reforçando cada peça da [Armadura nano](#/nano-armor) com **Placas de irídio**. Cada peça armazena **4.000.000 IE**, carrega na tensão **Altíssima** (`2.048 IE/t`) e entrega defesa nível netherita (`24` de armadura total, `12,0` de resistência e resistência à repulsão), junto com todas as proteções elétricas do traje nano."
+      "en": "**Quantum Armor** is Faktocraft's endgame electric suit, forged by reinforcing each piece of [Nano Armor](#/nano-armor) with **Iridium Plates**. Each piece holds **4,000,000 IE**, charges at **Very High** tier (`2,048 IE/t`), and provides defense beyond netherite (`24` total armor, `12.0` toughness and knockback resistance) alongside all electric Nano protections.",
+      "pt": "A **Armadura quântica** é o traje elétrico de fim de jogo do Faktocraft, forjado reforçando cada peça da [Armadura nano](#/nano-armor) com **Placas de irídio**. Cada peça armazena **4.000.000 IE**, carrega na tensão **Altíssima** (`2.048 IE/t`) e entrega defesa acima da netherita (`24` de armadura total, `12,0` de resistência e resistência à repulsão), junto com todas as proteções elétricas do traje nano."
     },
     {
       "type": "icons",
@@ -94,7 +94,10 @@
             "en": "4 armor, 3.0 toughness, 10% KB res.",
             "pt": "4 armadura, 3,0 resist., 10% anti-repulsão"
           },
-          "4,000,000 IE (Very High)",
+          {
+            "en": "4,000,000 IE (Very High)",
+            "pt": "4.000.000 IE (Altíssima)"
+          },
           {
             "en": "5 Iridium Plates + 1 Nano Helmet",
             "pt": "5 Placas de irídio + 1 Capacete nano"
@@ -109,7 +112,10 @@
             "en": "9 armor, 3.0 toughness, 10% KB res.",
             "pt": "9 armadura, 3,0 resist., 10% anti-repulsão"
           },
-          "4,000,000 IE (Very High)",
+          {
+            "en": "4,000,000 IE (Very High)",
+            "pt": "4.000.000 IE (Altíssima)"
+          },
           {
             "en": "7 Iridium Plates + 1 Nano Chestplate",
             "pt": "7 Placas de irídio + 1 Peitoral nano"
@@ -124,7 +130,10 @@
             "en": "7 armor, 3.0 toughness, 10% KB res.",
             "pt": "7 armadura, 3,0 resist., 10% anti-repulsão"
           },
-          "4,000,000 IE (Very High)",
+          {
+            "en": "4,000,000 IE (Very High)",
+            "pt": "4.000.000 IE (Altíssima)"
+          },
           {
             "en": "7 Iridium Plates + 1 Nano Leggings",
             "pt": "7 Placas de irídio + 1 Calças nano"
@@ -139,7 +148,10 @@
             "en": "4 armor, 3.0 toughness, 10% KB res.",
             "pt": "4 armadura, 3,0 resist., 10% anti-repulsão"
           },
-          "4,000,000 IE (Very High)",
+          {
+            "en": "4,000,000 IE (Very High)",
+            "pt": "4.000.000 IE (Altíssima)"
+          },
           {
             "en": "4 Iridium Plates + 1 Nano Boots",
             "pt": "4 Placas de irídio + 1 Botas nano"
@@ -149,8 +161,8 @@
     },
     {
       "type": "p",
-      "en": "Upgrading a full [Nano Armor](#/nano-armor) suit takes **23 Iridium Plates** in total - gathered from dungeon/end loot or replicated with [UU-Matter](#/machines-endgame). Together the four pieces hold **16,000,000 IE**, provide **24 armor**, **12.0 toughness** and **40% knockback resistance**, and are fire-resistant as dropped items.",
-      "pt": "Evoluir o conjunto completo da [Armadura nano](#/nano-armor) custa **23 Placas de irídio** ao todo - obtidas em saques de estruturas ou replicadas com [UU-Matter](#/machines-endgame). Juntas, as quatro peças guardam **16.000.000 IE**, dão **24 de armadura**, **12,0 de resistência** e **40% de resistência à repulsão**, e são resistentes ao fogo se caírem no chão."
+      "en": "Upgrading a full [Nano Armor](#/nano-armor) suit takes **23 Iridium Plates** in total. Iridium comes from [Iridium Ore](#/world): crush it into Iridium Shards, compress nine shards into Iridium, craft a Raw Iridium Plate from four Iridium, four Advanced Alloy and a diamond, then compress the raw plate. The [Replicator](#/machines-endgame) can also copy any plate you have scanned. Together the four pieces hold **16,000,000 IE**, provide **24 armor**, **12.0 toughness** and **40% knockback resistance**, and are fire-resistant as dropped items.",
+      "pt": "Evoluir o conjunto completo da [Armadura nano](#/nano-armor) custa **23 Placas de irídio** ao todo. O irídio vem do [Minério de irídio](#/world): triture para obter Fragmentos de irídio, comprima nove fragmentos em Irídio, faça uma Placa de irídio bruta com quatro Irídios, quatro Ligas avançadas e um diamante, e comprima a placa bruta. O [Replicador](#/machines-endgame) também copia qualquer placa que você já escaneou. Juntas, as quatro peças guardam **16.000.000 IE**, dão **24 de armadura**, **12,0 de resistência** e **40% de resistência à repulsão**, e são resistentes ao fogo se caírem no chão."
     },
     {
       "type": "h",

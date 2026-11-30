@@ -94,7 +94,10 @@
             "en": "3 armor, 2.0 toughness",
             "pt": "3 armadura, 2,0 resistência"
           },
-          "1,000,000 IE (High)",
+          {
+            "en": "1,000,000 IE (High)",
+            "pt": "1.000.000 IE (Alta)"
+          },
           {
             "en": "4 Carbon Plates, 1 Energy Crystal, 1 Night Vision Goggles",
             "pt": "4 Placas de carbono, 1 Cristal de energia, 1 Óculos de visão noturna"
@@ -109,7 +112,10 @@
             "en": "8 armor, 2.0 toughness",
             "pt": "8 armadura, 2,0 resistência"
           },
-          "1,000,000 IE (High)",
+          {
+            "en": "1,000,000 IE (High)",
+            "pt": "1.000.000 IE (Alta)"
+          },
           {
             "en": "7 Carbon Plates, 1 Energy Crystal",
             "pt": "7 Placas de carbono, 1 Cristal de energia"
@@ -124,7 +130,10 @@
             "en": "6 armor, 2.0 toughness",
             "pt": "6 armadura, 2,0 resistência"
           },
-          "1,000,000 IE (High)",
+          {
+            "en": "1,000,000 IE (High)",
+            "pt": "1.000.000 IE (Alta)"
+          },
           {
             "en": "6 Carbon Plates, 1 Energy Crystal",
             "pt": "6 Placas de carbono, 1 Cristal de energia"
@@ -139,7 +148,10 @@
             "en": "3 armor, 2.0 toughness",
             "pt": "3 armadura, 2,0 resistência"
           },
-          "1,000,000 IE (High)",
+          {
+            "en": "1,000,000 IE (High)",
+            "pt": "1.000.000 IE (Alta)"
+          },
           {
             "en": "4 Carbon Plates, 1 Energy Crystal",
             "pt": "4 Placas de carbono, 1 Cristal de energia"
